@@ -5,7 +5,7 @@ body {
   color: #fff;
 }
 
-/* ---- NAVBAR ---- */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -41,7 +41,7 @@ body {
   transform: scale(1.1);
 }
 
-/* ---- MAIN PHOTO ---- */
+
 .main-photo {
   position: relative;
   text-align: center;
@@ -83,7 +83,7 @@ body {
   font-weight: bold;
 }
 
-/* ---- CARS SECTION ---- */
+
 .cars {
   text-align: center;
   background-color: #111;
@@ -158,7 +158,7 @@ body {
   height: 20px;
 }
 
-/* ---- RENT BUTTON ---- */
+
 .rent-btn {
   margin-top: 15px;
   background-color: #801729;
